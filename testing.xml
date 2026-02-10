@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationSuite">
+    <test name="AllTests">
+        <classes>
+            <class name="tests.TestWebForm"/>
+            <class name="tests.TestDynamicWebImplicitWait"/>
+            <class name="tests.TestDynamicWebExplicitWait"/>
+        </classes>
+    </test>
+</suite>
